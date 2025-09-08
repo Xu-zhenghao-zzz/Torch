@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - 北京科技大学赓续抗战精神烽炬承光社会调研实践团</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- 添加Axios库 -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <!-- 导航栏 -->
+  <div id="navbar-container"></div>
+
+  <!-- 页面标题 -->
+  <div class="bg-primary text-white py-5">
+    <div class="container">
+      <h1>联系我们</h1>
+      <p class="lead">重走抗战路，赓续民族魂 - 欢迎与我们联系，共同传承抗战精神</p>
+    </div>
+  </div>
+
+  <!-- 联系信息 -->
+  <section class="container my-5">
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <h2 class="section-title">联系方式</h2>
+        <div class="mt-4">
+          <div class="d-flex mb-4">
+            <div class="flex-shrink-0">
+              <i class="bi bi-geo-alt fs-2 text-primary"></i>
+            </div>
+            <div class="ms-3">
+              <h5>团队地址</h5>
+              <p>北京市海淀区学院路30号北京科技大学</p>
+            </div>
+          </div>
+          
+          <div class="d-flex mb-4">
+            <div class="flex-shrink-0">
+              <i class="bi bi-telephone fs-2 text-primary"></i>
+            </div>
+            <div class="ms-3">
+              <h5>联系电话</h5>
+              <p>+86 181 3535 5646</p>
+            </div>
+          </div>
+          
+          <div class="d-flex mb-4">
+            <div class="flex-shrink-0">
+              <i class="bi bi-envelope fs-2 text-primary"></i>
+            </div>
+            <div class="ms-3">
+              <h5>电子邮箱</h5>
+              <p>U202442468@ustb.edu.cn</p>
+            </div>
+          </div>
+          
+          <div class="d-flex">
+            <div class="flex-shrink-0">
+              <i class="bi bi-clock fs-2 text-primary"></i>
+            </div>
+            <div class="ms-3">
+              <h5>工作时间</h5>
+              <p>周一至周五: 9:00 - 18:00<br>周六、周日: 休息</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-lg-6">
+  <h2 class="section-title">弹幕留言</h2>
+  <div id="danmu-container" style="position:relative;height:220px;background:#fff;border-radius:8px;overflow:hidden;border:1px solid #eee;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作意向 -->
+  <section class="bg-light py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">合作意向</h2>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <!-- 红色主题联合调研SVG图片 -->
+              <div class="mb-3 d-flex justify-content-center">
+                <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="32" cy="32" r="32" fill="#d32f2f"/>
+                  <path d="M18 38c2-4 6-6 10-6s8 2 10 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M22 30c0-4 4-8 10-8s10 4 10 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="24" y="40" width="16" height="8" rx="4" fill="#fff"/>
+                  <path d="M28 44l8-8" stroke="#d32f2f" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h4>联合调研</h4>
+              <p>欢迎其他高校、研究机构与我们开展联合调研活动，共同挖掘和传承抗战精神。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-people fs-1 text-primary mb-3"></i>
+              <h4>宣讲合作</h4>
+              <p>我们愿意走进学校、社区、企业，开展抗战精神宣讲活动，传播爱国主义教育。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <div class="card-body">
+              <i class="bi bi-book fs-1 text-primary mb-3"></i>
+              <h4>资料共享</h4>
+              <p>我们收集的抗战历史资料和口述历史记录，愿意与相关机构共享，促进学术研究。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 地图 -->
+  <section class="container-fluid p-0 mb-5">
+    <div class="row g-0">
+      <div class="col-12">
+        <h2 class="text-center mb-4">团队位置</h2>
+        <div class="map-container">
+          <iframe src="https://map.baidu.com/poi/%E5%8C%97%E4%BA%AC%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6/@1163566.5,400123.5,15z?uid=fa3e7f0a5c913f4cde9d70cd&ugc_type=3&ugc_ver=1&device_ratio=1&compat=1&pcevaname=pc4.1&newfrom=zhuzhan_webmap&querytype=detl&da_src=shareurl" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+          <div class="row">
+            <div class="col-md-4 mb-4">
+              <h5>联系我们</h5>
+              <p><i class="bi bi-geo-alt"></i> 地址：北京市海淀区学院路30号北京科技大学</p>
+              <p><i class="bi bi-telephone"></i> 电话：+86 181 3535 5646</p>
+              <p><i class="bi bi-envelope"></i> 邮箱：U202442468@ustb.edu.cn</p>
+            </div>
+            <div class="col-md-4 mb-4">
+              <h5>快速链接</h5>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="text-white">首页</a></li>
+                <li><a href="about.html" class="text-white">团队介绍</a></li>
+                <li><a href="products.html" class="text-white">调研成果</a></li>
+                <li><a href="news.html" class="text-white">活动动态</a></li>
+                <li><a href="contact.html" class="text-white">联系我们</a></li>
+              </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+              <h5>关注我们</h5>
+              <div class="d-flex gap-3 fs-4">
+                <a href="#" class="text-white" title="微信">
+                  <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#7BB32E"/><ellipse cx="24" cy="28" rx="14" ry="10" fill="#fff"/><circle cx="18" cy="28" r="2" fill="#7BB32E"/><circle cx="30" cy="28" r="2" fill="#7BB32E"/></svg>
+                </a>
+                <a href="#" class="text-white" title="QQ">
+                  <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="24" fill="#1296db"/><ellipse cx="24" cy="30" rx="10" ry="6" fill="#fff"/><circle cx="18" cy="24" r="2" fill="#1296db"/><circle cx="30" cy="24" r="2" fill="#1296db"/></svg>
+                </a>
+                <a href="#" class="text-white" title="抖音">
+                  <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#000"/><path d="M20 32a6 6 0 1 0 6-6V16h4a4 4 0 0 1-4-4" stroke="#fff" stroke-width="2"/><circle cx="26" cy="32" r="2" fill="#FE2C55"/></svg>
+                </a>
+                <a href="#" class="text-white" title="快手">
+                  <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#FF6600"/><circle cx="16" cy="24" r="4" fill="#fff"/><circle cx="32" cy="24" r="4" fill="#fff"/><rect x="20" y="20" width="8" height="8" rx="4" fill="#fff"/></svg>
+                </a>
+                <a href="#" class="text-white" title="bilibili">
+                  <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#00A1D6"/><rect x="12" y="16" width="24" height="16" rx="6" fill="#fff"/><path d="M18 20l2 2m8-2l-2 2" stroke="#00A1D6" stroke-width="2" stroke-linecap="round"/></svg>
+                </a>
+              </div>
+              <div class="mt-3">
+                <img src="https://via.placeholder.com/120x120?text=WeChat+QR" alt="微信公众号" class="img-fluid">
+              </div>
+            </div>
+          </div>
+          <hr>
+          <div class="text-center">
+            <p>© 2025 北京科技大学赓续抗战精神烽炬承光社会调研实践团 版权所有</p>
+            <p class="small">重走抗战路，赓续民族魂</p>
+          </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/main.js"></script>
+  <!-- AI弹幕脚本 -->
+  <script>
+    // 红色社会实践主题弹幕内容
+    const danmuMessages = [
+      "赓续抗战精神，传承民族血脉！",
+      "青春心向党，实践铸信仰！",
+      "重走抗战路，铭记历史使命！",
+      "烽火岁月，薪火相传！",
+      "弘扬爱国主义，赓续红色基因！",
+      "社会实践，见证信仰力量！",
+      "抗战精神照亮前行之路！",
+      "赓续民族魂，砥砺奋进新时代！",
+      "红色调研，青春担当！",
+      "铭记历史，奋发图强！",
+      "赓续抗战烽火，点燃青春梦想！",
+      "实践团在行动，传承抗战精神！",
+      "不忘初心，牢记使命！",
+      "抗战故事，代代相传！",
+      "红色实践，青春无悔！"
+    ];
+    // 弹幕容器
+    const danmuContainer = document.getElementById('danmu-container');
+    // 随机颜色（以红色为主）
+    function getDanmuColor() {
+      const reds = ["#d32f2f", "#b71c1c", "#e53935", "#c62828", "#f44336", "#ff1744", "#ad1457"];
+      return reds[Math.floor(Math.random() * reds.length)];
+    }
+    // 生成弹幕
+    function createDanmu(text) {
+      const danmu = document.createElement('div');
+      danmu.textContent = text;
+      danmu.style.position = 'absolute';
+      danmu.style.whiteSpace = 'nowrap';
+      danmu.style.fontSize = (18 + Math.random() * 8) + 'px';
+      danmu.style.fontWeight = 'bold';
+      danmu.style.color = getDanmuColor();
+      danmu.style.top = (Math.random() * 180) + 'px';
+      danmu.style.left = danmuContainer.offsetWidth + 'px';
+      danmu.style.pointerEvents = 'none';
+      danmu.style.textShadow = '1px 1px 2px #fff, 0 0 6px #d32f2f';
+      danmuContainer.appendChild(danmu);
+      // 动画
+      let left = danmuContainer.offsetWidth;
+      const speed = 2 + Math.random() * 2;
+      function move() {
+        left -= speed;
+        danmu.style.left = left + 'px';
+        if (left + danmu.offsetWidth < 0) {
+          danmuContainer.removeChild(danmu);
+        } else {
+          requestAnimationFrame(move);
+        }
+      }
+      move();
+    }
+    // 定时生成弹幕
+    setInterval(() => {
+      const text = danmuMessages[Math.floor(Math.random() * danmuMessages.length)];
+      createDanmu(text);
+    }, 1200);
+  </script>
+</body>
+</html> 
